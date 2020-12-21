@@ -1,0 +1,1 @@
+Welcome to the CS335-GROUP6-ONLINE-BUS-TICKETNG-SYSTEM wiki!
