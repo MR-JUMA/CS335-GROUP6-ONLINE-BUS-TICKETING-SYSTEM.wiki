@@ -11,7 +11,7 @@
 | 09 | The system should allow users to view the price, departure time, available seat(s), pick-up point and drop point. |
 | 10 | The system should allow users to select the bus of his or her choice depending on the departure time and travel class. |
 | 11 | The system should prompt users to sign in, continue as a guest or sign up upon trying to making payments. |
-| 12 | The system should request users to fill in their personal information after booking to generate a ticket. |
+| 12 | The system should request users to fill in their personal information after booking to generate a ticket such as name, sex and phone number. |
 | 13 | The system should allow user(s) to choose payment options. |
 | 14 | The system should allow users to download and print their tickets after making payments. |
 
