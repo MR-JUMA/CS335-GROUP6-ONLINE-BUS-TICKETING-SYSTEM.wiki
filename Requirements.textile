@@ -1,5 +1,4 @@
 | **S/No**  |**Functional requirements:**  |
-| ------------- | ------------- |
 | 01 | The system should allow System Administrator(s) to register. |
 | 02 | The system should allow the Administrator to arrange the bus routes. |
 | 03 | The system should allow the Administrator to update bus and route status. |
@@ -16,7 +15,6 @@
 | 14 | The system should allow users to download and print their tickets after making payments. |
 
 | **S/No** | **Non-functional Requirements** |
-| ------------- | ------------- |
 | 01 | The system shall provide an easy ticket reservation environment for user(s) that are self-directed. |
 | 02 | The system will provide efficient and usable interfaces that will allow the users to navigate through the reservation easily. |
 | 03 | The system will act as an "open" platform, where users have a flexible searching environment. |
