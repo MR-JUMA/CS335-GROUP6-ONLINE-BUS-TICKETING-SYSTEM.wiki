@@ -33,7 +33,10 @@ NEGATIVE RISK MANAGEMENT STRATEGIES
 
 Accept
 
-Acceptance can be passive acceptance or active acceptance; passive acceptance requires no action except to document the risk and leaving the team to deal with the risks as they occur. 
+Acceptance can be passive acceptance or active acceptance; passive acceptance requires no action except to document the risk and leaving the team to deal with the risks as they occur.
+
+$Escalate
+-You use the escalate risk response strategy when you can not manage risk on your own because you lack the authority ,resources or knowledge required for response 
 
 POSITIVE RISK MANAGEMENT STRATEGIES
 
@@ -48,3 +51,13 @@ POSITIVE RISK MANAGEMENT STRATEGIES
 Involve stakeholders
 
 -Involve them throughout the process, from asking for their participation with the risk assessment template and over the whole course of the project
+
+$Exploit
+-this response strategy tries to make sure that risk happens so you get the perceived benefit from situation. Simple ways to do this could be train the team in order to increase extra skills
+
+$Enhance
+-Enhancing the opportunity can come about when you focus on the causes of the opportunities
+
+
+
+ 
